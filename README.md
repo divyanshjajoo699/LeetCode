@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/divyanshjajoo699/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/divyanshjajoo699/LeetCode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/divyanshjajoo699/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/divyanshjajoo699/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/divyanshjajoo699/LeetCode/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/divyanshjajoo699/LeetCode/tree/master/0912-sort-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/divyanshjajoo699/LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/divyanshjajoo699/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/divyanshjajoo699/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/divyanshjajoo699/LeetCode/tree/master/0268-missing-number) |
+| [0496-next-greater-element-i](https://github.com/divyanshjajoo699/LeetCode/tree/master/0496-next-greater-element-i) |
 ## Math
 |  |
 | ------- |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/divyanshjajoo699/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/divyanshjajoo699/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/divyanshjajoo699/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/divyanshjajoo699/LeetCode/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -220,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/divyanshjajoo699/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/divyanshjajoo699/LeetCode/tree/master/0232-implement-queue-using-stacks) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/divyanshjajoo699/LeetCode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
